@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SpeakerGuard AI",
+  "description": "An advanced acoustic analysis tool that uses Gemini Live API to detect if the other party has enabled their speakerphone by analyzing echo signatures and room acoustics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
